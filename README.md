@@ -187,6 +187,8 @@ docs/                 Lyzr setup, demo script, screenshots
 
 ## Team Outliers · DSATM, Bengaluru
 
+**Suhani Koul · Kounsar Abbass Dar · Shifa**
+
 Built for Tech4Bharat 2026 at the Global Accelerator Vision Summit.
 
 The Kannada and Hindi lines should be checked by native speakers before any pilot. The procedural guidance is indicative for Karnataka; confirm it with the taluk office. All data in this repository is synthetic.
