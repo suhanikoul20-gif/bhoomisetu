@@ -1,0 +1,15 @@
+{
+  "name": "bhoomisetu",
+  "version": "0.1.0",
+  "description": "BhoomiSetu – From Pahani to Paisa. A voice-first agentic AI that turns unclear land records into one clear case to sell, inherit or borrow against. Tech4Bharat 2026 prototype.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "node --test tests/*.test.js",
+    "build:single": "node scripts/build-single.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
